@@ -3,3 +3,6 @@ dist
 .vite
 coverage
 .DS_Store
+backend/.env
+__pycache__/
+*.pyc
